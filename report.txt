@@ -1,2 +1,1 @@
-Laboratory work #1. Student: Vadim Krohmal
-Basic Git operations learning
+This content is ONLY in Krohmal branch
